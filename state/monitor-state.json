@@ -1,26 +1,26 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-05T08:44:57.556Z",
+  "updatedAt": "2026-12-05T17:43:22.826Z",
   "targets": {
     "crimsonwitch-zenless": {
       "id": "crimsonwitch-zenless",
-      "lastCheck": "2026-12-05T08:44:57.555Z",
+      "lastCheck": "2026-12-05T17:43:22.824Z",
       "lastHash": "33a358b3efa03a4ae142e90b0593b1226ad1805bf76ba2c8a1e8e6d8cd0c764b",
       "lastContent": "[\n  {\n    \"title\": \"INKSHIFT34\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#INKSHIFT34\",\n    \"description\": \"Polychrome x20 — Denny x2222\",\n    \"pubDate\": \"Sat, 21 Nov 2026 13:14:37 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#INKSHIFT34\"\n  },\n  {\n    \"title\": \"HOLLOWRUN34\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#HOLLOWRUN34\",\n    \"description\": \"Polychrome x20 — Denny x2222\",\n    \"pubDate\": \"Sat, 21 Nov 2026 13:06:30 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#HOLLOWRUN34\"\n  },\n  {\n    \"title\": \"LEVELUP34\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#LEVELUP34\",\n    \"description\": \"Polychrome x20 — Denny x2222\",\n    \"pubDate\": \"Sat, 21 Nov 2026 11:18:49 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#LEVELUP34\"\n  },\n  {\n    \"title\": \"ZZZ34SUNBRINGER\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#ZZZ34SUNBRINGER\",\n    \"description\": \"Polychrome x60 — Denny x6666\",\n    \"pubDate\": \"Fri, 20 Nov 2026 23:44:58 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#ZZZ34SUNBRINGER\"\n  },\n  {\n    \"title\": \"ZZZHSRCOLLAB\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#ZZZHSRCOLLAB\",\n    \"description\": \"Polychrome x50\",\n    \"pubDate\": \"Fri, 20 Nov 2026 23:44:07 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#ZZZHSRCOLLAB\"\n  },\n  {\n    \"title\": \"ZENLESSGIFT\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#ZENLESSGIFT\",\n    \"description\": \"Polychrome x50 — Official Investigator Log x2 — W-Engine Power Supply x3 — Bangboo Algorithm Module x1\",\n    \"pubDate\": \"Thu, 04 Jul 2024 00:00:00 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Zenless_Zone_Zero#ZENLESSGIFT\"\n  }\n]",
       "lastSuccess": true,
       "lastError": null,
-      "checkCount": 3022,
+      "checkCount": 3023,
       "changeCount": 34,
       "lastChangeAt": "2026-12-03T15:59:16.854Z"
     },
     "crimsonwitch-genshin": {
       "id": "crimsonwitch-genshin",
-      "lastCheck": "2026-12-05T08:44:57.540Z",
+      "lastCheck": "2026-12-05T17:43:22.821Z",
       "lastHash": "263cf54b8f804c1ffb457e8dbfba96eede1ae2a7cb7157b30f42f36914d65239",
       "lastContent": "[\n  {\n    \"title\": \"Anastasya\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#Anastasya\",\n    \"description\": \"Mora x20000 — Hero's Wit x2 — Mystic Enhancement Ore x2\",\n    \"pubDate\": \"Fri, 04 Dec 2026 23:05:40 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#Anastasya\"\n  },\n  {\n    \"title\": \"BDDXLL2RKD9S\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#BDDXLL2RKD9S\",\n    \"description\": \"Primogem x60 — Adventurer's Experience x5\",\n    \"pubDate\": \"Fri, 04 Dec 2026 13:42:45 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#BDDXLL2RKD9S\"\n  },\n  {\n    \"title\": \"THEWORLDSHELOVES\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#THEWORLDSHELOVES\",\n    \"description\": \"Primogem x100 — Mystic Enhancement Ore x10\",\n    \"pubDate\": \"Fri, 04 Dec 2026 12:00:00 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#THEWORLDSHELOVES\"\n  },\n  {\n    \"title\": \"CRYOARCHONAFS\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#CRYOARCHONAFS\",\n    \"description\": \"Primogem x100 — Hero's Wit x5\",\n    \"pubDate\": \"Fri, 04 Dec 2026 12:00:00 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#CRYOARCHONAFS\"\n  },\n  {\n    \"title\": \"THEHEADMAID\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#THEHEADMAID\",\n    \"description\": \"Primogem x100 — Mora x50000\",\n    \"pubDate\": \"Fri, 04 Dec 2026 12:00:00 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#THEHEADMAID\"\n  },\n  {\n    \"title\": \"AZHGG7H2ZQZS\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#AZHGG7H2ZQZS\",\n    \"description\": \"Mora x10000 — Adventurer's Experience x10 — Fine Enhancement Ore x5 — Jueyun Chili Chicken x5 — Stir-Fried Fish Noodles x5\",\n    \"pubDate\": \"Wed, 25 Nov 2026 06:37:20 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#AZHGG7H2ZQZS\"\n  },\n  {\n    \"title\": \"POYMANSXF877\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#POYMANSXF877\",\n    \"description\": \"Primogem x20 — Geode of Replication x160\",\n    \"pubDate\": \"Fri, 20 Nov 2026 09:38:36 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#POYMANSXF877\"\n  },\n  {\n    \"title\": \"CDOF4X83H7X2\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#CDOF4X83H7X2\",\n    \"description\": \"Mora x10000 — Adventurer's Experience x10 — Fine Enhancement Ore x5 — Jueyun Chili Chicken x5 — Stir-Fried Fish Noodles x5\",\n    \"pubDate\": \"Wed, 04 Nov 2026 14:09:34 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#CDOF4X83H7X2\"\n  },\n  {\n    \"title\": \"PJ2KEBRAYSRM\",\n    \"link\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#PJ2KEBRAYSRM\",\n    \"description\": \"Primogem x60 — Adventurer's Experience x5\",\n    \"pubDate\": \"Fri, 23 Oct 2026 13:26:57 GMT\",\n    \"guid\": \"https://www.crimsonwitch.com/codes/Genshin_Impact#PJ2KEBRAYSRM\"\n  }\n]",
       "lastSuccess": true,
       "lastError": null,
-      "checkCount": 3022,
+      "checkCount": 3023,
       "changeCount": 69,
       "lastChangeAt": "2026-12-05T00:36:32.605Z"
     }
