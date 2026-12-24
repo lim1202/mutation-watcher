@@ -4,7 +4,7 @@ targets:
   # 美服艺术作品 API
   - id: "azurlane-us-artworks"
     name: "Azur Lane US Artworks"
-    url: "https://azurlane.yo-star.com/api/admin/special/public-list?page_index=1&page_num=12&type=1"
+    url: "https://azurlane.yo-star.com/api/special/public-list?page_index=1&page_num=12&type=1"
     webUrl: "https://azurlane.yo-star.com/#/art_exhibition"
     type: "api"
     jsonPath: "$.data"
